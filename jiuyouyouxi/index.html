@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九游游戏官网入口_九游官方客户端下载_九游手游大厅</title>
+<meta name="description" content="九游游戏官网入口为您提供九游官方客户端下载、手游大厅、游戏礼包与攻略资讯，一站直达九游游戏官网入口安心畅玩。">
+<meta name="keywords" content="九游游戏官网入口,九游官方客户端下载,九游手游大厅,九游游戏,九游礼包">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九游游戏官网入口",
+  "alternateName": "九游手游大厅",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "description": "九游游戏官网入口提供九游官方客户端下载、手游大厅、游戏礼包与攻略资讯。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "九游游戏",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=400&q=80"
+    }
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#f26b1d;
+  --brand-dark:#c9500c;
+  --brand-soft:#fff1e6;
+  --accent:#1f9e8f;
+  --accent-soft:#e6f6f3;
+  --ink:#1e2430;
+  --ink-2:#4a5468;
+  --ink-3:#7a8494;
+  --line:#e8ebf0;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(30,36,48,.08);
+  --shadow-lg:0 14px 40px rgba(30,36,48,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;color:var(--ink);
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#ffab5e);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(242,107,29,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid #ffdcc4;border-radius:10px;
+  font-size:.9rem;font-weight:600;padding:.45rem .8rem;cursor:pointer;
+}
+.main-nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap;margin-left:auto}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:10px;font-size:.94rem;font-weight:600;
+  color:var(--ink-2);transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.85rem 1.6rem;border-radius:999px;font-weight:700;font-size:1rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(242,107,29,.35)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#ffd3b5}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.btn-accent{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(31,158,143,.3)}
+.btn-accent:hover{background:#178275;transform:translateY(-2px)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#fff6ee 0%,#e9f6f4 55%,#f2f5fb 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;
+  background:radial-gradient(circle,rgba(242,107,29,.14),transparent 62%);
+  pointer-events:none;
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;padding:4.2rem 1.2rem 4.8rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;
+  position:relative;z-index:1;
+}
+.hero .eyebrow{
+  display:inline-block;background:#fff;border:1px solid #ffdcc4;color:var(--brand-dark);
+  font-size:.85rem;font-weight:700;padding:.3rem .9rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4vw,3rem);line-height:1.25;font-weight:900;
+  letter-spacing:-.5px;margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin-bottom:1.8rem;max-width:36em}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.hero-stats{display:flex;gap:2.2rem;flex-wrap:wrap;padding-top:1.2rem;border-top:1px solid #e6dfd7}
+.hero-stats .num{font-size:1.6rem;font-weight:900;color:var(--ink);line-height:1.2}
+.hero-stats .num span{color:var(--brand)}
+.hero-stats .lab{font-size:.85rem;color:var(--ink-3)}
+.hero-visual{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:6px solid #fff;position:relative;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.95);border-radius:14px;padding:.6rem .95rem;
+  box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge i{width:9px;height:9px;border-radius:50%;background:var(--accent);display:block}
+
+/* ---------- Sections ---------- */
+.section{max-width:1200px;margin:0 auto;padding:3.6rem 1.2rem}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .tag{
+  font-size:.82rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;
+  color:var(--accent);display:block;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.5rem,2.8vw,2.05rem);font-weight:900;line-height:1.3;margin-bottom:.6rem}
+.section-head p{color:var(--ink-2);font-size:1rem}
+
+/* ---------- Search / Filter ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.8rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow);
+}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;
+  background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.5rem .9rem;
+}
+.search-box input{
+  border:none;background:transparent;outline:none;font-size:.95rem;width:100%;color:var(--ink);
+  font-family:inherit;
+}
+.search-box svg{flex:none;color:var(--ink-3)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.87rem;font-weight:600;
+  cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(242,107,29,.3)}
+.filter-note{font-size:.86rem;color:var(--ink-3);margin-bottom:1rem;min-height:1.4em}
+
+/* ---------- Game Grid ---------- */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.game-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.game-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#ffd9c0}
+.game-card .thumb{position:relative;overflow:hidden;background:#eee}
+.game-card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.game-card:hover .thumb img{transform:scale(1.06)}
+.game-card .ribbon{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(30,36,48,.82);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:8px;backdrop-filter:blur(4px);
+}
+.game-card .body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.game-card h3{font-size:1.05rem;font-weight:800}
+.game-card p{font-size:.9rem;color:var(--ink-2);flex:1}
+.game-card .meta{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-3)}
+.game-card .meta span{
+  background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:.1rem .5rem;
+}
+.card-actions{display:flex;gap:.5rem;margin-top:.4rem}
+.icon-btn{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:10px;padding:.45rem .6rem;font-size:.85rem;font-weight:600;
+  cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.icon-btn.liked{background:#ffe9e9;border-color:#ffb8b8;color:#d43b3b}
+.icon-btn.saved{background:var(--accent-soft);border-color:#b6e3dc;color:#128076}
+
+/* ---------- Feature / Reasons ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem;transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.9rem;font-size:1.2rem;font-weight:900;
+}
+.feature:nth-child(even) .ico{background:var(--accent-soft);color:#128076}
+.feature h3{font-size:1.02rem;font-weight:800;margin-bottom:.45rem}
+.feature p{font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- Download steps ---------- */
+.steps-wrap{
+  background:#fff;border:1px solid var(--line);border-radius:24px;
+  padding:2.4rem 1.8rem;box-shadow:var(--shadow);
+}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;counter-reset:step}
+.step{position:relative;padding-top:.4rem}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:38px;height:38px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:900;font-size:1rem;margin-bottom:.8rem;
+}
+.step h3{font-size:1rem;font-weight:800;margin-bottom:.4rem}
+.step p{font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- Article list ---------- */
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article .kicker{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.5px}
+.article h3{font-size:1.05rem;font-weight:800;line-height:1.45}
+.article p{font-size:.9rem;color:var(--ink-2)}
+.article .foot{font-size:.8rem;color:var(--ink-3);display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;margin-top:.2rem}
+
+/* ---------- FAQ ---------- */
+.faq{display:flex;flex-direction:column;gap:.8rem;max-width:920px}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq-item.open{border-color:#ffd9c0;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q .plus{
+  flex:none;width:26px;height:26px;border-radius:8px;background:var(--brand-soft);
+  color:var(--brand-dark);display:grid;place-items:center;font-weight:900;
+  transition:transform .25s,background .2s;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease,padding .28s ease;
+  padding:0 1.2rem;font-size:.93rem;color:var(--ink-2);
+}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.2rem 1.15rem}
+
+/* ---------- CTA banner ---------- */
+.cta{
+  background:linear-gradient(135deg,#1e2430,#2c3648 60%,#3a2a1f);
+  color:#fff;border-radius:24px;padding:2.8rem 2rem;text-align:center;
+  position:relative;overflow:hidden;box-shadow:var(--shadow-lg);
+}
+.cta::before{
+  content:"";position:absolute;inset:-50% auto auto -10%;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(242,107,29,.35),transparent 65%);
+}
+.cta h2{font-size:clamp(1.4rem,2.6vw,1.95rem);font-weight:900;margin-bottom:.7rem;position:relative}
+.cta p{color:#c9d1de;margin-bottom:1.6rem;position:relative;font-size:.98rem}
+.cta .cta-actions{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap;position:relative}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#1a1f29;color:#aab3c2;margin-top:1rem}
+.footer-inner{
+  max-width:1200px;margin:0 auto;padding:3rem 1.2rem 2rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;
+}
+.site-footer h4{color:#fff;font-size:.98rem;font-weight:800;margin-bottom:.85rem}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem}
+.site-footer a{transition:color .2s}
+.site-footer a:hover{color:var(--brand)}
+.site-footer .about p{font-size:.9rem;line-height:1.8;max-width:32em}
+.footer-bottom{
+  border-top:1px solid #2a3241;padding:1.2rem;text-align:center;
+  font-size:.82rem;color:#7c8698;max-width:1200px;margin:0 auto;
+}
+.footer-bottom a{color:#aab3c2}
+
+/* ---------- Floating ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:900;
+  box-shadow:0 8px 24px rgba(242,107,29,.45);
+  opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:opacity .25s,transform .25s,visibility .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1e2430;color:#fff;padding:.75rem 1.4rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transition:all .28s;z-index:200;white-space:nowrap;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2.2rem;padding:2.6rem 1.2rem 3.2rem}
+  .grid-4,.feature-grid,.steps{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    flex-basis:100%;flex-direction:column;align-items:stretch;gap:.15rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  .main-nav.open{max-height:420px;padding:.4rem 0 .6rem}
+  .main-nav a{padding:.7rem .9rem}
+  .grid-3,.grid-2,.article-list{grid-template-columns:1fr}
+  .feature-grid,.steps{grid-template-columns:1fr}
+  .hero-stats{gap:1.4rem}
+  .section{padding:2.6rem 1.1rem}
+  .steps-wrap{padding:1.7rem 1.2rem}
+  .footer-inner{grid-template-columns:1fr;gap:1.6rem}
+  .btn{width:100%}
+  .hero-actions{gap:.7rem}
+  .cta{padding:2.1rem 1.3rem}
+}
+@media (max-width:480px){
+  .hero-stats .num{font-size:1.35rem}
+  .game-card .thumb img{aspect-ratio:16/9}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="九游游戏官网入口首页">
+      <span class="mark" aria-hidden="true">九</span>
+      九游游戏官网入口
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#games">热门游戏</a>
+      <a href="#why">平台优势</a>
+      <a href="#download">下载指南</a>
+      <a href="#news">游戏资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">官方入口 · 安全直达</span>
+        <h1 id="heroTitle">九游游戏官网入口，<em>一站式手游大厅</em>畅玩新体验</h1>
+        <p class="lead">
+          想要快速找到正版、稳定的九游游戏官网入口？这里汇集九游官方客户端下载通道、全区服手游大厅与每日礼包资讯。无论是休闲消除、策略对战还是开放世界探索，从九游游戏官网入口进入即可完成下载、安装、账号登录与礼包领取，全程无多余跳转，让每一次开黑都顺畅省心。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">立即获取下载指南</a>
+          <a class="btn btn-ghost" href="#games">浏览手游大厅</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="num">1200<span>+</span></div>
+            <div class="lab">收录手游数量</div>
+          </div>
+          <div>
+            <div class="num">98<span>%</span></div>
+            <div class="lab">安装成功率</div>
+          </div>
+          <div>
+            <div class="num">每日</div>
+            <div class="lab">礼包更新频次</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80" alt="九游游戏官网入口手游大厅界面与玩家畅玩场景展示" loading="eager" width="900" height="675">
+        <div class="hero-badge"><i aria-hidden="true"></i> 官方入口通道正常服务中</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Games -->
+  <section class="section" id="games" aria-labelledby="gamesTitle">
+    <div class="section-head">
+      <span class="tag">Games Hall</span>
+      <h2 id="gamesTitle">九游手游大厅：热门游戏与礼包速查</h2>
+      <p>下面这份清单按类型整理了当前九游手游大厅里人气较高的作品，点击任一分区标签即可筛选，也可以直接输入游戏名称快速定位，帮助你从九游游戏官网入口一步进入心仪的服务器。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="searchInput" placeholder="输入游戏名称，如：星海、三国、消除…" aria-label="搜索九游手游大厅游戏">
+      </div>
+      <div class="chips" role="group" aria-label="游戏分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="rpg">角色扮演</button>
+        <button class="chip" data-filter="strategy">策略对战</button>
+        <button class="chip" data-filter="casual">休闲益智</button>
+        <button class="chip" data-filter="moba">竞技射击</button>
+      </div>
+    </div>
+    <p class="filter-note" id="filterNote" aria-live="polite">共展示 8 款手游，均为九游手游大厅推荐作品。</p>
+
+    <div class="grid grid-4" id="gameGrid">
+
+      <article class="game-card" data-cat="rpg" data-name="星海纪行">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=700&q=80" alt="星海纪行开放世界角色扮演手游画面" loading="lazy" width="700" height="438">
+          <span class="ribbon">角色扮演</span>
+        </div>
+        <div class="body">
+          <h3>星海纪行</h3>
+          <p>开放世界探索与小队养成玩法，支持跨服组队，通过九游游戏官网入口进入可直接领取新手航道礼包。</p>
+          <div class="meta"><span>开放世界</span><span>组队</span><span>礼包</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">286</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="game-card" data-cat="strategy" data-name="三国纵横策">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=80" alt="三国纵横策策略对战手游界面截图" loading="lazy" width="700" height="438">
+          <span class="ribbon">策略对战</span>
+        </div>
+        <div class="body">
+          <h3>三国纵横策</h3>
+          <p>沙盘推演与联盟攻城结合，赛季制排行清晰，九游手游大厅内可查看全区服开服时间表。</p>
+          <div class="meta"><span>沙盘</span><span>联盟</span><span>赛季制</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">412</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="game-card" data-cat="casual" data-name="甜心消除季">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=700&q=80" alt="甜心消除季休闲益智手游关卡画面" loading="lazy" width="700" height="438">
+          <span class="ribbon">休闲益智</span>
+        </div>
+        <div class="body">
+          <h3>甜心消除季</h3>
+          <p>三消结合闯关剧情，单局五分钟，适合碎片时间；九游官方客户端下载后自动同步关卡进度。</p>
+          <div class="meta"><span>三消</span><span>闯关</span><span>轻量</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">531</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="game-card" data-cat="moba" data-name="破晓枪线">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=80" alt="破晓枪线竞技射击手游对战场景" loading="lazy" width="700" height="438">
+          <span class="ribbon">竞技射击</span>
+        </div>
+        <div class="body">
+          <h3>破晓枪线</h3>
+          <p>百人跳伞与短局排位并行，帧率自适应；在九游游戏官网入口下载可获限定时装体验卡。</p>
+          <div class="meta"><span>射击</span><span>排位</span><span>百人局</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">367</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="game-card" data-cat="rpg" data-name="云顶仙途">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?auto=format&fit=crop&w=700&q=80" alt="云顶仙途仙侠角色扮演手游人物立绘" loading="lazy" width="700" height="438">
+          <span class="ribbon">角色扮演</span>
+        </div>
+        <div class="body">
+          <h3>云顶仙途</h3>
+          <p>御剑飞行与宗门争夺玩法，支持云存档；九游手游大厅提供每日签到礼包与开服提醒。</p>
+          <div class="meta"><span>仙侠</span><span>宗门</span><span>云存档</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">245</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="game-card" data-cat="strategy" data-name="钢铁纪元">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1563089145-599997674d42?auto=format&fit=crop&w=700&q=80" alt="钢铁纪元即时战略手游城市建设画面" loading="lazy" width="700" height="438">
+          <span class="ribbon">策略对战</span>
+        </div>
+        <div class="body">
+          <h3>钢铁纪元</h3>
+          <p>基地建设与即时行军结合，联盟协作体验完整；通过九游官方客户端下载可领取资源加速包。</p>
+          <div class="meta"><span>即时战略</span><span>基地</span><span>联盟</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">198</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="game-card" data-cat="casual" data-name="猫咪咖啡馆物语">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=700&q=80" alt="猫咪咖啡馆物语模拟经营休闲手游界面" loading="lazy" width="700" height="438">
+          <span class="ribbon">休闲益智</span>
+        </div>
+        <div class="body">
+          <h3>猫咪咖啡馆物语</h3>
+          <p>模拟经营与收集图鉴结合，节奏舒缓；九游游戏官网入口提供自动续签礼包，适合日常放松。</p>
+          <div class="meta"><span>模拟经营</span><span>收集</span><span>治愈</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">322</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="game-card" data-cat="moba" data-name="极地乱斗场">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=80" alt="极地乱斗场多人在线竞技手游团战画面" loading="lazy" width="700" height="438">
+          <span class="ribbon">竞技射击</span>
+        </div>
+        <div class="body">
+          <h3>极地乱斗场</h3>
+          <p>快节奏五人团战，单局平均十二分钟；在九游手游大厅可预约新赛季并领取英雄体验券。</p>
+          <div class="meta"><span>团战</span><span>快节奏</span><span>排位</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">459</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div style="margin-top:1.6rem;display:flex;gap:.8rem;flex-wrap:wrap">
+      <button class="btn btn-accent" id="copyLinkBtn" type="button">复制本页链接</button>
+      <button class="btn btn-ghost" id="shareBtn" type="button">分享给好友</button>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section class="section" id="why" aria-labelledby="whyTitle">
+    <div class="section-head">
+      <span class="tag">Why Us</span>
+      <h2 id="whyTitle">为什么认准九游游戏官网入口</h2>
+      <p>一个稳定可信的入口，直接决定下载速度、账号安全与活动福利的到账效率。九游游戏官网入口把这三件事放在最前面，让玩家少走弯路。</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature">
+        <div class="ico" aria-hidden="true">盾</div>
+        <h3>正版渠道保障</h3>
+        <p>所有客户端均来自官方发布通道，安装包经过完整性校验，避免第三方修改包带来的封号与隐私风险。</p>
+      </div>
+      <div class="feature">
+        <div class="ico" aria-hidden="true">速</div>
+        <h3>下载稳定不卡顿</h3>
+        <p>多节点分发与断点续传，弱网环境下也能完成九游官方客户端下载，安装过程自动适配设备存储空间。</p>
+      </div>
+      <div class="feature">
+        <div class="ico" aria-hidden="true">礼</div>
+        <h3>礼包一键到账</h3>
+        <p>九游手游大厅内置礼包中心，登录后可查看可用兑换码，领取记录清晰可查，避免重复提交。</p>
+      </div>
+      <div class="feature">
+        <div class="ico" aria-hidden="true">服</div>
+        <h3>全区服信息同步</h3>
+        <p>开服时间、维护公告与版本更新统一呈现，玩家不必在多个页面之间来回比对，决策更快。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download -->
+  <section class="section" id="download" aria-labelledby="dlTitle">
+    <div class="section-head">
+      <span class="tag">Download Guide</span>
+      <h2 id="dlTitle">九游官方客户端下载四步走</h2>
+      <p>不论使用安卓手机、平板还是桌面端模拟环境，按照下面的顺序操作，通常几分钟内就能完成安装并进入九游手游大厅。</p>
+    </div>
+    <div class="steps-wrap">
+      <div class="steps">
+        <div class="step">
+          <h3>确认访问来源</h3>
+          <p>在浏览器地址栏确认当前页面确为九游游戏官网入口，避免误入仿冒页面。建议将入口加入书签，后续直接访问。</p>
+        </div>
+        <div class="step">
+          <h3>选择设备版本</h3>
+          <p>根据手机系统选择对应安装包。系统过旧的设备建议先升级到受支持的版本，以减少闪退与兼容性问题。</p>
+        </div>
+        <div class="step">
+          <h3>完成安装与登录</h3>
+          <p>安装完成后用手机号或已有账号登录，系统会自动识别设备并推荐适配度较高的热门游戏。</p>
+        </div>
+        <div class="step">
+          <h3>领取专属礼包</h3>
+          <p>进入九游手游大厅的礼包中心，按提示领取新手与回流礼包，领取后回到游戏内兑换即可生效。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="section-head">
+      <span class="tag">News &amp; Guides</span>
+      <h2 id="newsTitle">九游游戏资讯与玩法解析</h2>
+      <p>从版本更新到阵容搭配，从新手行程到赛季冲分节奏，这里持续整理与九游游戏官网入口相关的实用内容，帮助玩家少踩坑。</p>
+    </div>
+    <div class="article-list" id="articleList">
+      <article class="article">
+        <span class="kicker">版本速递</span>
+        <h3>冬季大版本更新要点：跨服组队与自定义房间</h3>
+        <p>本次更新围绕组队体验做了较大调整，跨服匹配延迟进一步降低，同时开放自定义房间的观战席位。更新后建议先在九游手游大厅确认客户端是否需要补丁，再进入排位赛，避免中途中断影响段位。</p>
+        <div class="foot"><span>2026-12-03</span><span>阅读约 4 分钟</span></div>
+      </article>
+      <article class="article">
+        <span class="kicker">新手攻略</span>
+        <h3>第一次进入九游游戏官网入口，先做这三件事</h3>
+        <p>第一件事是完成账号绑定，确保换设备后可找回进度；第二件事是浏览礼包中心，把有效期短的新手礼包先领下来；第三件事是设置下载与更新策略，避免自动更新占用夜间流量。</p>
+        <div class="foot"><span>2026-12-01</span><span>阅读约 3 分钟</span></div>
+      </article>
+      <article class="article">
+        <span class="kicker">玩法解析</span>
+        <h3>策略类手游的赛季节奏：前期铺开还是中期爆发</h3>
+        <p>以沙盘与联盟玩法为主的策略游戏，前七天的资源分配往往决定整个赛季的上限。建议优先保证生产与仓储，而不是过早投入高强度对抗，把联盟积分集中在关键节点冲刺更划算。</p>
+        <div class="foot"><span>2026-11-28</span><span>阅读约 5 分钟</span></div>
+      </article>
+      <article class="article">
+        <span class="kicker">安全提醒</span>
+        <h3>识别仿冒入口的五个细节，保护你的游戏账号</h3>
+        <p>仿冒页面常在下载按钮旁堆叠诱导性广告，或要求输入额外验证信息。正规的九游游戏官网入口不会索要账号密码以外的敏感资料，也不会要求关闭系统安全防护后再安装。</p>
+        <div class="foot"><span>2026-11-25</span><span>阅读约 4 分钟</span></div>
+      </article>
+      <article class="article">
+        <span class="kicker">活动预告</span>
+        <h3>年末礼包周：连续签到与回流奖励叠加说明</h3>
+        <p>年末活动期间，签到与回流奖励可叠加领取，但同一设备每日仅计算一次有效签到。建议在九游手游大厅内按提醒节奏领取，避免错过限定时段发放的稀有道具。</p>
+        <div class="foot"><span>2026-11-22</span><span>阅读约 3 分钟</span></div>
+      </article>
+      <article class="article">
+        <span class="kicker">设备适配</span>
+        <h3>中低端机型卡顿怎么办：三个通用优化思路</h3>
+        <p>先关闭后台常驻应用，再把画质调整为中等并锁定帧率；若仍出现掉帧，可在九游官方客户端下载设置中清理缓存数据。多数中低端设备经过上述调整后能稳定运行主流手游。</p>
+        <div class="foot"><span>2026-11-19</span><span>阅读约 4 分钟</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <span class="tag">FAQ</span>
+      <h2 id="faqTitle">关于九游游戏官网入口的常见问题</h2>
+      <p>以下问题来自玩家反馈，点击任意条目即可展开查看解答。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">九游游戏官网入口下载的客户端是否安全？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>通过官方入口获取的安装包均经过完整性校验，与官方发布渠道保持一致。安装前建议核对包名与文件大小，并保持系统安全设置开启，不要关闭安全防护后再安装来源不明的文件。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">礼包领取后为什么没有立刻到账？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>礼包物资通常需要回到游戏内以兑换码或邮件形式发放，部分限时礼包存在服务器同步延迟。建议在九游手游大厅的礼包中心确认领取状态，再进入游戏主界面查看邮箱与公告。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">换手机后游戏进度会丢失吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>只要新设备登录的是同一账号，进度会随云端存档同步。若使用游客账号，建议先在旧设备完成账号绑定，再更换设备，以免出现无法找回进度的情况。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么同一款游戏在不同页面显示的大小不同？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>安装包体积会随版本更新、压缩方式与设备架构变化。页面展示的数值通常为参考值，实际大小以九游官方客户端下载时显示为准，两者存在少量差异属于正常现象。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面打不开或下载缓慢怎么处理？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>先切换网络环境尝试刷新，再确认浏览器是否开启了拦截脚本的插件。若下载过程中断，可重新进入九游游戏官网入口，客户端会保留已下载部分继续传输。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="cta">
+      <h2 id="ctaTitle">现在就从九游游戏官网入口开始</h2>
+      <p>海量手游、每日礼包与全区服信息一站式呈现，安装一次即可长期使用，换设备也能快速找回全部进度。</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="#download">查看下载步骤</a>
+        <a class="btn btn-ghost" href="#games">返回手游大厅</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="about">
+      <h4>九游游戏官网入口</h4>
+      <p>专注为手游玩家提供清晰的入口指引、稳定的客户端下载路径与实用的礼包资讯，让寻找九游游戏官网入口这件事变得简单可信。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#games">九游手游大厅</a></li>
+        <li><a href="#why">平台优势</a></li>
+        <li><a href="#download">官方客户端下载</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>热门内容</h4>
+      <ul>
+        <li><a href="#news">游戏资讯与攻略</a></li>
+        <li><a href="#games">礼包速查清单</a></li>
+        <li><a href="#news">活动预告</a></li>
+        <li><a href="#why">安全下载说明</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>使用提示</h4>
+      <ul>
+        <li>请通过官方入口访问</li>
+        <li>合理安排游戏时间</li>
+        <li>妥善保管账号信息</li>
+        <li>未成年人请在监护下使用</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 九游游戏官网入口 · 本页内容用于展示平台入口与游戏资讯，实际游戏服务以官方说明为准。
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---- 搜索与分类筛选 ---- */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#gameGrid .game-card');
+  var filterNote = document.getElementById('filterNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKw = kw === '' || name.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(shown === 0){
+      filterNote.textContent = '未找到匹配的手游，请更换关键词或切换分类标签。';
+    }else{
+      filterNote.textContent = '当前展示 ' + shown + ' 款手游，均为九游手游大厅推荐作品。';
+    }
+  }
+
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---- 点赞 ---- */
+  function makeCounter(btn, key){
+    var numEl = btn.querySelector('.like-num');
+    var base = parseInt(numEl.textContent, 10) || 0;
+    btn.dataset.base = base;
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? base + 1 : base;
+    });
+  }
+  document.querySelectorAll('.like-btn').forEach(function(btn){ makeCounter(btn); });
+
+  /* ---- 收藏状态切换 ---- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，可在九游手游大厅查看' : '已取消收藏');
+    });
+  });
+
+  /* ---- Toast ---- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 复制链接 ---- */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快分享九游游戏官网入口给好友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，快分享给好友'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---- 分享提示 ---- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title:'九游游戏官网入口', text:'九游游戏官网入口，一站式手游大厅', url:url })
+        .then(function(){ showToast('分享完成'); })
+        .catch(function(){ showToast('可复制本页链接后发送给好友'); });
+    }else{
+      showToast('请复制本页链接后发送给好友');
+    }
+  });
+
+  /* ---- FAQ 展开折叠 ---- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
